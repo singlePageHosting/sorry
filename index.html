@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>I'm Sorry 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating petals background -->
+  <div class="petals-container" id="petals"></div>
+
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="hero">
+      <div class="hero-glow"></div>
+      <p class="hero-label">A letter from the heart</p>
+      <h1 class="hero-title">I'm <em>Sorry</em> 🌸</h1>
+      <p class="hero-sub">For every time I made you feel less than the wonderful person you are.</p>
+    </header>
+
+    <!-- Messages Section -->
+    <section class="messages">
+
+      <div class="msg-card" style="--delay: 0.1s">
+        <span class="msg-icon">💌</span>
+        <p class="msg-placeholder">You are such a lovely, pure, and comforting soul. You have always been a safe space for me, and it breaks my heart to realize that I haven't been that same safe space for you. I am so sorry for taking your comfort for granted.</p>
+      </div>
+
+      <div class="msg-card" style="--delay: 0.3s">
+        <span class="msg-icon">🌷</span>
+        <p class="msg-placeholder">I know my texts can sound cold or rude sometimes, but that is never my heart. Whether it was the 'sorry' text that has been haunting you until now, or making you feel like I was counting that silly 'jnv' suffix thing, I was wrong. I am sorry for every mistake.</p>
+      </div>
+
+      <div class="msg-card" style="--delay: 0.5s">
+        <span class="msg-icon">✨</span>
+        <p class="msg-placeholder">I finally see how badly I've handled things and how much I've hurt your feelings. I am deeply, truly sorry for every message that caused you pain. You mean the world to me, and I promise to be the gentle, understanding person you deserve. I will never hurt you like that again.</p>
+      </div>
+
+    </section>
+
+    <!-- Forgiveness Section -->
+    <section class="forgive-section">
+      <p class="forgive-question">So… do you forgive me? 🥺</p>
+
+      <div class="btn-group">
+        <button class="btn btn-yes" id="yesBtn" onclick="handleYes()">Yes 💖</button>
+        <button class="btn btn-no"  id="noBtn"  onmouseover="runAwayNo(event)" ontouchstart="runAwayNo(event)">No 😤</button>
+      </div>
+
+      <p class="no-hint" id="noHint"></p>
+    </section>
+
+    <!-- Yes Celebration (hidden until clicked) -->
+    <section class="celebrate" id="celebrate" style="display:none;">
+      <div class="celebrate-inner">
+        <div class="celebrate-emoji">🥰</div>
+        <h2>Thank you so much!</h2>
+        <p>You have no idea how much this means to me. I promise to be better — always. 💕</p>
+
+        <!-- Audio player — replace src with your file -->
+        <audio id="sorryAudio" controls>
+          <source src="audio.ogg" type="audio/ogg" />
+          <!-- Add your audio file as audio.ogg in the same folder -->
+          Your browser does not support the audio element.
+        </audio>
+        <p class="audio-note">🎵 (syd is song ko sun ne k bad fav song change krna pad jaye 😅, hassi ko control kre 🤭 pleaseee yrr maf kr de 🥹)</p>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
